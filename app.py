@@ -31,7 +31,7 @@ analytics_data = {
 # -----------------------------------------------------------------------------
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 MODEL_PATH = os.path.join(BASE_DIR, "sentiment.pkl")
-VECTORIZER_PATH = os.path.join(BASE_DIR, "vectorizer(1).pkl")
+VECTORIZER_PATH = os.path.join(BASE_DIR, "vectorizer (1).pkl")
 
 try:
     vectorizer = joblib.load(VECTORIZER_PATH)
